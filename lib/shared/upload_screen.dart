@@ -1,9 +1,8 @@
 import 'dart:io';
 import 'package:flutter/material.dart';
 import 'package:image_picker/image_picker.dart';
-import '../patient/result_screen.dart';
+import '/screens/patient/result_screen.dart';
 import '../../services/api_service.dart';
-import 'package:easy_localization/easy_localization.dart';
 
 class UploadScreen extends StatefulWidget {
   const UploadScreen({super.key});
